@@ -11,4 +11,4 @@
 
 ## Как заменить Telegram
 
-Замени `https://t.me/jeronuimo` в трёх HTML-файлах.
+Замени `https://t.me/parabell7777` в трёх HTML-файлах.
