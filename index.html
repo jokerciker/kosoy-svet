@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0f15">
+<meta name="description" content="Косой свет — портфолио ИИ-видео. ABYSS: авторский концепт рекламы парфюма.">
+<meta property="og:title" content="Косой свет · Видеопортфолио">
+<meta property="og:description" content="ABYSS. Из тёмной воды, света и стекла.">
+<meta property="og:image" content="https://jokerciker.github.io/kosoy-svet/abyss-poster.webp">
+<title>Косой свет · Видеопортфолио</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0f15'/%3E%3Cpath d='M7 23 25 9M15 24l10-8' stroke='%23dbbe87' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--bg:#0b0f15;--ink:#f2eee6;--quiet:#aab3bd;--gold:#dcbe86;--line:#303640;--wrap:1160px;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,video:focus-visible{outline:2px solid var(--gold);outline-offset:5px}a:hover{color:var(--gold)}h1,h2,p,figure{margin:0}img,video{display:block;width:100%}[hidden]{display:none!important}.wrap{width:min(var(--wrap),100% - 80px);margin-inline:auto}
+.skip{position:fixed;top:10px;left:10px;transform:translateY(-200%);background:var(--ink);color:var(--bg);z-index:2;padding:8px}.skip:focus{transform:none}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:76px;border-bottom:1px solid var(--line)}.brand{font-weight:720;letter-spacing:.05em}.brand::before{content:'';display:inline-block;width:19px;height:10px;margin-right:10px;background:linear-gradient(145deg,transparent 45%,var(--gold) 46% 54%,transparent 55%);vertical-align:1px}.nav{display:flex;gap:25px;color:var(--quiet);font-size:.86rem}.nav a{padding:10px 0;display:inline-block}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(265px,350px);align-items:center;gap:clamp(35px,8vw,124px);padding-block:56px 64px}.kicker{font-size:.74rem;text-transform:uppercase;letter-spacing:.17em;color:var(--gold);font-weight:650}.title{font:400 clamp(6rem,13vw,10rem)/.89 var(--serif);letter-spacing:-.055em;margin:16px 0 20px}.tagline{font:400 clamp(1.85rem,4vw,3.15rem)/1.15 var(--serif)}.copy{max-width:42ch;color:var(--quiet);margin-top:18px;line-height:1.62}.meta{display:flex;gap:11px;flex-wrap:wrap;margin-top:26px;color:var(--quiet);font-size:.78rem}.meta span{border:1px solid var(--line);padding:5px 10px;border-radius:2px}
+.media{min-width:0;scroll-margin-top:18px}.screen{aspect-ratio:9/16;position:relative;overflow:hidden;border:1px solid #46505f;background:#101823;isolation:isolate}.screen img,.screen video{height:100%;position:absolute;inset:0}.screen img{object-fit:cover}.screen video{object-fit:contain;background:#080b10}.screen-label{position:absolute;left:12px;bottom:12px;padding:5px 8px;color:#f0e8da;background:#10151ee8;letter-spacing:.06em;font-size:.68rem}.caption{display:flex;justify-content:space-between;gap:6px 15px;flex-wrap:wrap;padding-top:9px;color:var(--quiet);font-size:.72rem}.caption span:last-child{font-variant-numeric:tabular-nums}
+.sequence{padding-block:25px 62px;border-top:1px solid var(--line);scroll-margin-top:10px}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:20px}.section-head h2,.about h2{font:400 clamp(1.95rem,4.4vw,3.05rem)/1.1 var(--serif)}.section-head p{color:var(--quiet);font-size:.85rem}.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.frames img{aspect-ratio:1.65;object-fit:cover;border:1px solid var(--line)}.frames figure:nth-child(1) img{object-position:50% 51%}.frames figure:nth-child(2) img{object-position:50% 50%}.frames figure:nth-child(3) img{object-position:50% 43%}.frames figcaption{margin-top:8px;font-size:.9rem}.frames small{color:var(--gold);margin-right:7px;font-size:.7rem}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;border-top:1px solid var(--line);padding-block:31px 48px}.about p:not(.kicker){color:var(--quiet);max-width:46ch}.about h2{margin-top:8px}.contact{display:inline-flex;align-items:center;gap:12px;margin-top:14px;padding:8px 0 4px;border-bottom:1px solid var(--gold);color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-block:16px 26px;color:var(--quiet);font-size:.75rem}
+@media(max-width:760px){.wrap{width:calc(100% - 36px)}.mast{min-height:61px}.nav{gap:14px}.hero{grid-template-columns:1fr;padding-block:30px 34px;gap:24px}.title{font-size:clamp(4.6rem,19vw,8rem);margin:10px 0 12px}.copy{margin-top:10px}.meta{margin-top:13px}.media{width:min(100%,390px)}.sequence{padding-block:21px 31px}.about{grid-template-columns:1fr;gap:12px;padding-block:24px 30px}.frames{gap:7px}.frames img{aspect-ratio:.86}.frames small{display:block}.frames figcaption{font-size:.78rem;line-height:1.25}}
+@media(max-width:355px){.wrap{width:calc(100% - 24px)}.brand{font-size:.9rem}.nav{font-size:.78rem}.brand::before{margin-right:5px}.title{font-size:4.43rem}}
+</style>
+</head>
+<body id="top">
+<a href="#project" class="skip">К проекту</a>
+<header class="wrap mast">
+<a href="#top" class="brand">Косой свет</a>
+<nav class="nav" aria-label="Навигация"><a href="#project">Работа</a><a href="#about">Об авторе</a><a href="#about" id="nav-contact" hidden>Контакт</a></nav>
+</header>
+<main class="wrap">
+<section class="hero" id="project" aria-labelledby="project-title">
+<div class="intro">
+<p class="kicker">Видеопортфолио · 01</p>
+<h1 class="title" id="project-title">ABYSS</h1>
+<p class="tagline">Глубина внутри.</p>
+<p class="copy">Авторский концепт рекламы парфюма. Морская волна, тёмное стекло и один золотой блик, который ведёт взгляд от горизонта к флакону.</p>
+<div class="meta" aria-label="Формат"><span>ИИ-видео</span><span>9:16</span><span>15 секунд</span></div>
+</div>
+<figure class="media" id="film">
+<div class="screen" id="screen">
+<img src="abyss-poster.webp" fetchpriority="high" alt="Флакон ABYSS с золотой крышкой на камне посреди тёмного моря" width="822" height="1460">
+<span class="screen-label" id="poster-label">Постер проекта</span>
+<video id="abyss-player" controls playsinline preload="none" poster="abyss-poster.webp" aria-label="Ролик ABYSS" hidden></video>
+</div>
+<figcaption class="caption"><span id="video-note">Авторский концепт</span><span>ABYSS / 01</span></figcaption>
+</figure>
+</section>
+<section class="sequence" aria-labelledby="sequence-title">
+<div class="section-head"><h2 id="sequence-title">Из моря в кадр</h2><p>Три кадра из раскадровки</p></div>
+<div class="frames">
+<figure><img loading="lazy" src="abyss-ocean.webp" alt="Золотая кромка морской волны на рассвете"><figcaption><small>01</small>Гребень</figcaption></figure>
+<figure><img loading="lazy" src="abyss-drop.webp" alt="Рассвет отражается в капле на стекле"><figcaption><small>02</small>Отражение</figcaption></figure>
+<figure><img loading="lazy" src="abyss-impact.webp" alt="Волна разбивается за флаконом, стоящим на камне"><figcaption><small>03</small>Удар волны</figcaption></figure>
+</div>
+</section>
+<section class="about" id="about" aria-labelledby="about-title">
+<div><p class="kicker">Об авторе</p><h2 id="about-title">Николай</h2></div>
+<div><p>Делаю короткие ИИ-видео: предметные ролики и сцены по своим рассказам. Начинаю с раскадровки, чтобы кадры работали на одну историю.</p><a class="contact" id="contact" hidden>Связаться со мной <span aria-hidden="true">↗</span></a></div>
+</section>
+</main>
+<footer class="wrap">Косой свет · Видеопортфолио</footer>
+<script>
+'use strict';
+// ВИДЕО: загрузи abyss.mp4 рядом с index.html, затем впиши './abyss.mp4' внутрь кавычек.
+const VIDEO_SRC = '';
+// КОНТАКТ: впиши публичную ссылку https://… или mailto:…; пустое значение скрывает кнопку.
+const CONTACT_URL = '';
+const player = document.getElementById('abyss-player');
+const posterLabel = document.getElementById('poster-label');
+const videoNote = document.getElementById('video-note');
+if (VIDEO_SRC.trim()) {
+  player.addEventListener('error', () => {
+    player.hidden = true;
+    posterLabel.hidden = false;
+    videoNote.textContent = 'Видео пока недоступно';
+  });
+  player.src = VIDEO_SRC;
+  player.hidden = false;
+  posterLabel.hidden = true;
+  videoNote.textContent = 'Ролик ABYSS';
+}
+if (/^(https:\/\/|mailto:)/i.test(CONTACT_URL)) {
+  const contact = document.getElementById('contact');
+  contact.href = CONTACT_URL;
+  contact.hidden = false;
+  document.getElementById('nav-contact').hidden = false;
+}
+</script>
+</body>
+</html>
