@@ -3,91 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b0f15">
-<meta name="description" content="Косой свет — портфолио ИИ-видео. ABYSS: авторский концепт рекламы парфюма.">
-<meta property="og:title" content="Косой свет · Видеопортфолио">
-<meta property="og:description" content="ABYSS. Из тёмной воды, света и стекла.">
+<meta name="theme-color" content="#eeeae1">
+<meta name="description" content="Косой свет — портфолио Николая. Короткие предметные видео по фотографиям, от раскадровки до монтажа.">
+<meta property="og:title" content="Косой свет · Предметные видео">
+<meta property="og:description" content="ABYSS. Авторский рекламный концепт парфюма.">
 <meta property="og:image" content="https://jokerciker.github.io/kosoy-svet/abyss-poster.webp">
-<title>Косой свет · Видеопортфолио</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0f15'/%3E%3Cpath d='M7 23 25 9M15 24l10-8' stroke='%23dbbe87' stroke-width='2'/%3E%3C/svg%3E">
+<title>Косой свет · Предметные видео</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='6' fill='%2319212a'/%3E%3Cpath d='M8 30 31 10' stroke='%23e0bb80' stroke-width='3'/%3E%3C/svg%3E">
 <style>
-:root{color-scheme:dark;--bg:#0b0f15;--ink:#f2eee6;--quiet:#aab3bd;--gold:#dcbe86;--line:#303640;--wrap:1160px;--serif:Georgia,'Times New Roman',serif}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,video:focus-visible{outline:2px solid var(--gold);outline-offset:5px}a:hover{color:var(--gold)}h1,h2,p,figure{margin:0}img,video{display:block;width:100%}[hidden]{display:none!important}.wrap{width:min(var(--wrap),100% - 80px);margin-inline:auto}
-.skip{position:fixed;top:10px;left:10px;transform:translateY(-200%);background:var(--ink);color:var(--bg);z-index:2;padding:8px}.skip:focus{transform:none}
-.mast{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:76px;border-bottom:1px solid var(--line)}.brand{font-weight:720;letter-spacing:.05em}.brand::before{content:'';display:inline-block;width:19px;height:10px;margin-right:10px;background:linear-gradient(145deg,transparent 45%,var(--gold) 46% 54%,transparent 55%);vertical-align:1px}.nav{display:flex;gap:25px;color:var(--quiet);font-size:.86rem}.nav a{padding:10px 0;display:inline-block}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(265px,350px);align-items:center;gap:clamp(35px,8vw,124px);padding-block:56px 64px}.kicker{font-size:.74rem;text-transform:uppercase;letter-spacing:.17em;color:var(--gold);font-weight:650}.title{font:400 clamp(6rem,13vw,10rem)/.89 var(--serif);letter-spacing:-.055em;margin:16px 0 20px}.tagline{font:400 clamp(1.85rem,4vw,3.15rem)/1.15 var(--serif)}.copy{max-width:42ch;color:var(--quiet);margin-top:18px;line-height:1.62}.meta{display:flex;gap:11px;flex-wrap:wrap;margin-top:26px;color:var(--quiet);font-size:.78rem}.meta span{border:1px solid var(--line);padding:5px 10px;border-radius:2px}
-.media{min-width:0;scroll-margin-top:18px}.screen{aspect-ratio:9/16;position:relative;overflow:hidden;border:1px solid #46505f;background:#101823;isolation:isolate}.screen img,.screen video{height:100%;position:absolute;inset:0}.screen img{object-fit:cover}.screen video{object-fit:contain;background:#080b10}.screen-label{position:absolute;left:12px;bottom:12px;padding:5px 8px;color:#f0e8da;background:#10151ee8;letter-spacing:.06em;font-size:.68rem}.caption{display:flex;justify-content:space-between;gap:6px 15px;flex-wrap:wrap;padding-top:9px;color:var(--quiet);font-size:.72rem}.caption span:last-child{font-variant-numeric:tabular-nums}
-.sequence{padding-block:25px 62px;border-top:1px solid var(--line);scroll-margin-top:10px}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:20px}.section-head h2,.about h2{font:400 clamp(1.95rem,4.4vw,3.05rem)/1.1 var(--serif)}.section-head p{color:var(--quiet);font-size:.85rem}.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.frames img{aspect-ratio:1.65;object-fit:cover;border:1px solid var(--line)}.frames figure:nth-child(1) img{object-position:50% 51%}.frames figure:nth-child(2) img{object-position:50% 50%}.frames figure:nth-child(3) img{object-position:50% 43%}.frames figcaption{margin-top:8px;font-size:.9rem}.frames small{color:var(--gold);margin-right:7px;font-size:.7rem}
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;border-top:1px solid var(--line);padding-block:31px 48px}.about p:not(.kicker){color:var(--quiet);max-width:46ch}.about h2{margin-top:8px}.contact{display:inline-flex;align-items:center;gap:12px;margin-top:14px;padding:8px 0 4px;border-bottom:1px solid var(--gold);color:var(--ink)}
-footer{border-top:1px solid var(--line);padding-block:16px 26px;color:var(--quiet);font-size:.75rem}
-@media(max-width:760px){.wrap{width:calc(100% - 36px)}.mast{min-height:61px}.nav{gap:14px}.hero{grid-template-columns:1fr;padding-block:30px 34px;gap:24px}.title{font-size:clamp(4.6rem,19vw,8rem);margin:10px 0 12px}.copy{margin-top:10px}.meta{margin-top:13px}.media{width:min(100%,390px)}.sequence{padding-block:21px 31px}.about{grid-template-columns:1fr;gap:12px;padding-block:24px 30px}.frames{gap:7px}.frames img{aspect-ratio:.86}.frames small{display:block}.frames figcaption{font-size:.78rem;line-height:1.25}}
-@media(max-width:355px){.wrap{width:calc(100% - 24px)}.brand{font-size:.9rem}.nav{font-size:.78rem}.brand::before{margin-right:5px}.title{font-size:4.43rem}}
+:root{--paper:#eeeae1;--ink:#1c2326;--mute:#545753;--line:#beb9ae;--accent:#73462f;--dark:#15202b;--cream:#faf5e9;--gold:#e0bb80;--serif:Georgia,'Times New Roman',serif}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 system-ui,sans-serif}a{color:inherit;text-underline-offset:.24em}img,video{display:block;width:100%}h1,h2,h3,p,figure{margin:0}strong{font-weight:650}[hidden]{display:none!important}button{font:inherit}a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid currentColor;outline-offset:5px}.container{width:min(1160px,calc(100% - 88px));margin-inline:auto}.skip{position:absolute;left:12px;top:12px;padding:8px;background:var(--paper);transform:translateY(-200%);z-index:3}.skip:focus{transform:none}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:18px;border-bottom:1px solid var(--line);min-height:69px}.wordmark{text-decoration:none;font-weight:750;letter-spacing:-.015em;white-space:nowrap}.wordmark::before{content:'';display:inline-block;width:2px;height:17px;transform:rotate(42deg);margin:0 11px 0 4px;background:var(--accent);vertical-align:-3px}.nav{display:flex;flex-wrap:wrap;gap:24px;font-size:.87rem}.nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.nav a:hover,.direct:hover{text-decoration:underline}.nav a:last-child{font-weight:650}
+.hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:clamp(32px,6vw,88px);padding-block:clamp(30px,5vw,72px) clamp(36px,6vw,82px)}.label{font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}h1{font:400 clamp(2.8rem,5.85vw,6.1rem)/.99 var(--serif);letter-spacing:-.06em;margin:14px 0 23px;text-wrap:balance}.lead{max-width:39ch;color:var(--mute);font-size:clamp(.98rem,1.35vw,1.16rem)}.actions{display:flex;align-items:center;gap:12px 23px;flex-wrap:wrap;margin-top:24px}.solid{display:inline-flex;align-items:center;min-height:46px;justify-content:center;padding:9px 17px;background:var(--ink);color:var(--cream);text-decoration:none;font-size:.91rem;font-weight:650}.solid:hover{background:#394348}.solid:focus-visible{outline-color:var(--ink)}.direct{display:inline-flex;align-items:center;min-height:44px;font-size:.9rem;font-weight:600;text-decoration:none}
+.gallery{background:var(--dark);color:var(--cream);padding:clamp(14px,2.3vw,28px);min-width:0;scroll-margin-top:20px}.gallery-bar,.gallery-caption{display:flex;justify-content:space-between;gap:7px 12px;flex-wrap:wrap;font-size:.73rem;letter-spacing:.09em;color:#d7d4cc}.gallery-bar span:first-child{color:var(--gold)}.gallery-caption{margin-top:12px;letter-spacing:.035em}.screen{width:min(100%,300px);margin:13px auto 0;aspect-ratio:9/16;position:relative;background:#0b131c;isolation:isolate;border:1px solid #ffffff38}.screen video{height:100%;object-fit:contain;background:#0b131c}.play{position:absolute;inset:0;border:0;color:white;background:transparent;cursor:pointer;display:grid;place-items:center}.play svg{width:62px;height:62px;padding:18px 17px 18px 21px;background:#111925d9;border:1px solid #ffffff9a;border-radius:50%}.play:hover svg{background:#1e2d3c}.fallback{margin-top:8px;font-size:.83rem}
+.case,.contact{border-top:1px solid var(--line);padding-block:clamp(25px,4.8vw,61px)}.case-head,.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px clamp(24px,6vw,88px);align-items:start}.case h2,.contact h2{font:400 clamp(2.2rem,5vw,4.6rem)/1.02 var(--serif);letter-spacing:-.045em;margin-top:8px}.case-head .explain{max-width:45ch;color:var(--mute);align-self:end}.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.3vw,16px);margin-top:24px}.frames img{aspect-ratio:1.48;object-fit:cover;background:#1c2935;border:1px solid var(--line)}.frames figure:nth-child(1) img{object-position:50% 51%}.frames figure:nth-child(3) img{object-position:50% 43%}.frames figcaption{padding-top:7px;font-size:.84rem}.frames small{margin-right:7px;color:var(--accent)}
+.contact h3{font-size:1rem;margin-bottom:8px}.contact p:not(.label){max-width:45ch;color:var(--mute)}.contact .solid{margin-top:18px}footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;padding-block:15px 27px;color:var(--mute);font-size:.78rem}
+@media(max-width:740px){.container{width:calc(100% - 36px)}.mast{min-height:57px}.nav{gap:13px}.hero,.case-head,.contact{grid-template-columns:1fr}.hero{gap:23px}.hero h1{max-width:13ch;margin:9px 0 13px}.actions{margin-top:13px}.gallery{padding:12px}.screen{width:min(100%,290px)}.frames img{aspect-ratio:.83}.frames figcaption{font-size:.73rem;line-height:1.4}.frames small{display:block}}
+@media(max-width:365px){.container{width:calc(100% - 28px)}.nav{gap:9px;font-size:.8rem}.wordmark{font-size:.9rem}.hero h1{font-size:2.57rem}}
 </style>
 </head>
 <body id="top">
-<a href="#project" class="skip">К проекту</a>
-<header class="wrap mast">
-<a href="#top" class="brand">Косой свет</a>
-<nav class="nav" aria-label="Навигация"><a href="#project">Работа</a><a href="#about">Об авторе</a><a href="#about" id="nav-contact" hidden>Контакт</a></nav>
+<a class="skip" href="#main">К содержанию</a>
+<header class="container mast">
+<a class="wordmark" href="#top">Косой свет</a>
+<nav class="nav" aria-label="Навигация"><a href="#work">Работа</a><a href="#contact">Контакт</a></nav>
 </header>
-<main class="wrap">
-<section class="hero" id="project" aria-labelledby="project-title">
-<div class="intro">
-<p class="kicker">Видеопортфолио · 01</p>
-<h1 class="title" id="project-title">ABYSS</h1>
-<p class="tagline">Глубина внутри.</p>
-<p class="copy">Авторский концепт рекламы парфюма. Морская волна, тёмное стекло и один золотой блик, который ведёт взгляд от горизонта к флакону.</p>
-<div class="meta" aria-label="Формат"><span>ИИ-видео</span><span>9:16</span><span>15 секунд</span></div>
+<main class="container" id="main">
+<section class="hero" aria-labelledby="title">
+<div>
+<p class="label">Видеопортфолио Николая</p>
+<h1 id="title">Предметные ролики по фото</h1>
+<p class="lead">Делаю короткие видео для товаров. Сначала собираю раскадровку, затем создаю сцены с помощью ИИ и монтирую ролик.</p>
+<div class="actions"><a class="solid" href="#film" id="watch">Смотреть ABYSS <span aria-hidden="true">&nbsp;↓</span></a><a class="direct" href="https://t.me/jeronuimo">Обсудить ролик <span aria-hidden="true">&nbsp;↗</span></a></div>
 </div>
-<figure class="media" id="film">
-<div class="screen" id="screen">
-<img src="abyss-poster.webp" fetchpriority="high" alt="Флакон ABYSS с золотой крышкой на камне посреди тёмного моря" width="822" height="1460">
-<span class="screen-label" id="poster-label">Постер проекта</span>
-<video id="abyss-player" controls playsinline preload="none" poster="abyss-poster.webp" aria-label="Ролик ABYSS" hidden></video>
+<figure class="gallery" id="film">
+<div class="gallery-bar"><span>01 / ABYSS</span><span>9:16 · 15 сек</span></div>
+<div class="screen">
+<video id="abyss-player" src="./abyss.mp4" controls playsinline preload="none" poster="abyss-poster.webp" aria-label="Ролик ABYSS"><a href="./abyss.mp4">Открыть MP4</a></video>
+<button class="play" id="play" type="button" aria-label="Воспроизвести ABYSS" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2v20l18-10z"/></svg></button>
 </div>
-<figcaption class="caption"><span id="video-note">Авторский концепт</span><span>ABYSS / 01</span></figcaption>
+<figcaption class="gallery-caption"><span>Парфюм · авторский концепт</span><a href="./abyss.mp4">Открыть MP4</a></figcaption>
+<p class="fallback" id="video-error" role="status" hidden>Плеер не загрузился. Попробуйте открыть MP4 по ссылке выше.</p>
 </figure>
 </section>
-<section class="sequence" aria-labelledby="sequence-title">
-<div class="section-head"><h2 id="sequence-title">Из моря в кадр</h2><p>Три кадра из раскадровки</p></div>
+<section class="case" id="work" aria-labelledby="case-title">
+<div class="case-head">
+<div><p class="label">01 / Раскадровка</p><h2 id="case-title">Как задуман ABYSS</h2></div>
+<p class="explain">Ролик начинается с золотой кромки волны. В следующем кадре тот же свет отражается в капле, а затем подводит взгляд к флакону. Так море и парфюм оказываются частью одной сцены.</p>
+</div>
 <div class="frames">
-<figure><img loading="lazy" src="abyss-ocean.webp" alt="Золотая кромка морской волны на рассвете"><figcaption><small>01</small>Гребень</figcaption></figure>
-<figure><img loading="lazy" src="abyss-drop.webp" alt="Рассвет отражается в капле на стекле"><figcaption><small>02</small>Отражение</figcaption></figure>
-<figure><img loading="lazy" src="abyss-impact.webp" alt="Волна разбивается за флаконом, стоящим на камне"><figcaption><small>03</small>Удар волны</figcaption></figure>
+<figure><img src="abyss-ocean.webp" loading="lazy" alt="Золотая кромка морской волны"><figcaption><small>01</small>Гребень</figcaption></figure>
+<figure><img src="abyss-drop.webp" loading="lazy" alt="Рассвет отражается в капле"><figcaption><small>02</small>Отражение</figcaption></figure>
+<figure><img src="abyss-impact.webp" loading="lazy" alt="Волна разбивается за флаконом на камне"><figcaption><small>03</small>Флакон и волна</figcaption></figure>
 </div>
 </section>
-<section class="about" id="about" aria-labelledby="about-title">
-<div><p class="kicker">Об авторе</p><h2 id="about-title">Николай</h2></div>
-<div><p>Делаю короткие ИИ-видео: предметные ролики и сцены по своим рассказам. Начинаю с раскадровки, чтобы кадры работали на одну историю.</p><a class="contact" id="contact" hidden>Связаться со мной <span aria-hidden="true">↗</span></a></div>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+<div><p class="label">Связь</p><h2 id="contact-title">Есть товар для ролика?</h2></div>
+<div><h3>Напишите мне в Telegram</h3><p>Пришлите фото или ссылку на товар. Расскажите, что важно показать и где выйдет ролик. Предложу, с какого кадра начать.</p><a class="solid" href="https://t.me/jeronuimo">@jeronuimo <span aria-hidden="true">&nbsp;↗</span></a></div>
 </section>
 </main>
-<footer class="wrap">Косой свет · Видеопортфолио</footer>
+<footer class="container"><span>Косой свет · Николай</span><a href="#top">Наверх ↑</a></footer>
 <script>
-'use strict';
-// ВИДЕО: загрузи abyss.mp4 рядом с index.html, затем впиши './abyss.mp4' внутрь кавычек.
-const VIDEO_SRC = './abyss.mp4';
-// КОНТАКТ: впиши публичную ссылку https://… или mailto:…; пустое значение скрывает кнопку.
-const CONTACT_URL = '';
 const player = document.getElementById('abyss-player');
-const posterLabel = document.getElementById('poster-label');
-const videoNote = document.getElementById('video-note');
-if (VIDEO_SRC.trim()) {
-  player.addEventListener('error', () => {
-    player.hidden = true;
-    posterLabel.hidden = false;
-    videoNote.textContent = 'Видео пока недоступно';
+const play = document.getElementById('play');
+const error = document.getElementById('video-error');
+play.hidden = false;
+function startVideo(){
+  play.hidden = true;
+  player.play().catch(() => {
+    error.hidden = !player.error;
+    player.focus({preventScroll:true});
   });
-  player.src = VIDEO_SRC;
-  player.hidden = false;
-  posterLabel.hidden = true;
-  videoNote.textContent = 'Ролик ABYSS';
 }
-if (/^(https:\/\/|mailto:)/i.test(CONTACT_URL)) {
-  const contact = document.getElementById('contact');
-  contact.href = CONTACT_URL;
-  contact.hidden = false;
-  document.getElementById('nav-contact').hidden = false;
-}
+play.addEventListener('click', startVideo);
+document.getElementById('watch').addEventListener('click', startVideo);
+player.addEventListener('error', () => {
+  play.hidden = true;
+  error.hidden = false;
+});
 </script>
 </body>
 </html>
